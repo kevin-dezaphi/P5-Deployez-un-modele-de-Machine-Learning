@@ -11,9 +11,11 @@ dependencies = [
     "category-encoders>=2.11.2",
     "ipykernel>=7.4.0",
     "jupyterlab>=4.6.6",
+    "lime>=0.2.0.1",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "pandas>=3.1.2",
+    "ruff>=0.17.6",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
 ]
