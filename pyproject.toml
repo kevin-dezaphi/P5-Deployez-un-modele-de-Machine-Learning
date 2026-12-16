@@ -9,15 +9,13 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "category-encoders>=2.11.2",
-    "ipykernel>=7.4.0",
-    "jupyterlab>=4.6.6",
-    "lime>=0.2.0.1",
-    "matplotlib>=3.11.2",
+    "fastapi>=0.165.0",
     "numpy>=2.5.5",
     "pandas>=3.1.2",
-    "ruff>=0.17.6",
-    "scikit-learn>=1.9.1",
-    "seaborn>=0.13.2",
+    "pydantic>=2.14.4",
+    "scikit-learn==1.9.1",
+    "sqlalchemy>=2.1.9",
+    "uvicorn>=0.56.0",
 ]
 
 [project.scripts]
@@ -26,3 +24,13 @@ p5-deployez-un-modele-de-machine-learning = "p5_deployez_un_modele_de_machine_le
 [build-system]
 requires = ["uv_build>=0.13.6,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "jupyterlab>=4.6.6",
+    "ipykernel>=7.4.0",
+    "lime>=0.2.0.1",
+    "matplotlib>=3.11.2",
+    "ruff>=0.17.6",
+    "seaborn>=0.13.2",
+]
