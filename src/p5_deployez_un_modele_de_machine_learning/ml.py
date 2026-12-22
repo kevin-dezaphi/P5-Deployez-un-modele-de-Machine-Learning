@@ -4,6 +4,7 @@ from pathlib import Path
 import pandas as pd
 
 MODEL_DIR = Path(__file__).resolve().parents[2] / "pickle"
+MODEL_VERSION = "1.0.0"
 
 with open(MODEL_DIR / "energy_use.pkl", "rb") as f:
     model_energy = pickle.load(f)
